@@ -1,5 +1,8 @@
 Welcome to the project_practicum wiki!
 
+![Матрица ответственных лиц]()
+
+
 |№ | Technology | Django | FastAPI | Scale |
 |--|------------|----------|----------|----------|
 |1 | ORM | 1 | 1 | |
