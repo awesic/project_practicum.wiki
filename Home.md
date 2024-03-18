@@ -1,6 +1,6 @@
 Welcome to the project_practicum wiki!
 
-![Матрица ответственных лиц]()
+[Матрица заинтересованных лиц](https://github.com/awesic/project_practicum/wiki/Матрица-заинтересованный-лиц)
 
 
 |№ | Technology | Django | FastAPI | Scale |
