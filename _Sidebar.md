@@ -1,0 +1,1 @@
+[Список операций проекта](https://awesic.github.io/project_practicum/)
